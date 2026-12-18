@@ -4,6 +4,6 @@
 
 - 正式访问地址：<https://ash55994.github.io/dynatech-gala-2027/>
 - 页面已做单文件内嵌，所有图片随 HTML 一起加载。
-- `share-card.png` 只用于微信分享卡片缩略图。
+- `share-card.png` 是 800×800 分享卡；`share-logo.png` 是正文首张 HTTPS 图片（600 px 宽），供微信默认转发抓取。
 
 如需更新，请修改源项目后重新生成并提交。
